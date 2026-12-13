@@ -351,6 +351,18 @@ This project was 100% AI-generated, but contributions are welcome!
 
 ---
 
+## Donate
+
+This project is **free**: no paid plans, no subscriptions, no paywalled features. The only way to support it is a voluntary donation. If it's useful to you, you can donate in crypto:
+
+| Network | Address |
+|---|---|
+| Bitcoin (BTC) | `bc1qxgn962xn2lmpuj7fva3p2xch076xceg3zkeaqg` |
+| Ethereum (ETH) | `0xb3992DC41E971311C504800c648b6ECF20C2aD8A` |
+| Solana (SOL) | `4xwvG5AGm1EESzfjMLPbgA5cdPrvi6KgWZX7p2Rp65Nu` |
+
+Send each coin only on its own network, and double-check the address before sending. Donations are voluntary and don't unlock anything; they help keep the software going.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
